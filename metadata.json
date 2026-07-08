@@ -1,0 +1,6 @@
+{
+  "name": "Сектор 12 — Барбершоп Актобе",
+  "description": "Премиум-барбершоп в Актобе — территория мужского стиля. Мужские стрижки, уход за бородой, детские стрижки и мужская химзавивка.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
